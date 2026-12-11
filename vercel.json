@@ -1,0 +1,9 @@
+{
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "framework": null,
+  "redirects": [
+    { "source": "/", "destination": "https://saumya.eu/", "permanent": true },
+    { "source": "/:path*", "destination": "https://saumya.eu/:path*", "permanent": true }
+  ]
+}
